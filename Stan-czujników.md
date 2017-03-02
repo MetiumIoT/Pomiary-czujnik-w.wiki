@@ -12,7 +12,7 @@ T - temperatura K - kompas P - prąd W - wilgotność
 **Uruchomienie** 09-01-2017 baterie akumulatory 600mAh i 2700mAh HR03 wymiana baterii 24-01-2017
 **Antena drut**
 ### T - temp A8 MAC 00170383
-**Uruchomienie** 29-12-2016
+**Uruchomienie** 29-12-2016 baterie 2x akumulatory 1000mAh **Antena drut**
 ### T - podłoga A9 MAC 001703CA
 **Uruchomienie** 09-02-2017 baterie 2x alkaiczne R6
 **Antena drut**
