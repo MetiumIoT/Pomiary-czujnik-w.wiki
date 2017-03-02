@@ -32,9 +32,11 @@ T - temperatura K - kompas P - prąd W - wilgotność
 ### T - Antena WiFi MAC 001701ED
 **Uruchomienie** 21-02-2017
 **Antena pionowa**
-### P - Gniazdko 1 MAC 00220030
+### P - Monitor 1 MAC 00220030
 **Uruchomienie** 27-02-2017 disconnect 01-03-2017 6:29 PU 9:10 
 **Antena czipowa**
-### P - Gniazdko 2 MAC 00220031
+### P - Komputer 2 MAC 00220031
 **Uruchomienie** 01-03-2017 
 **brak anteny**
+### K - Drzwi lazienki MAC 00230002
+**Uruchomienie** 02-03-2017 **Antena drut**
