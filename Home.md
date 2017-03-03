@@ -1,1 +1,1 @@
-Welcome to the Pomiary-czujnik-w wiki!
+Parametry techniczne urządzeń pomiarowych
