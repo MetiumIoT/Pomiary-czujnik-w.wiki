@@ -12,7 +12,7 @@
 ### T - Okno u E&R temp2 MAC 0017024C
 09-02-2017 baterie 2x alkaiczne LR03 
 ### T - Sufit A4 MAC 00170485
-24-02-2017 baterie 2x akumulatory 1000mAh HR03
+03-02-2017 baterie 2x zwykłe LR03 24-02-2017 baterie 2x akumulatory 1000mAh HR03
 ### K - mc6553 MAC 00230000
 23-02-2017 baterie 2x zwykłe R6 
 ### test MAC 00130020
