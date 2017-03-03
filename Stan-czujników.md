@@ -33,7 +33,9 @@ T - temperatura K - kompas P - prąd W - wilgotność
 **Uruchomienie** 21-02-2017 baterie 2x zwykłe R6 
 **Antena pionowa**
 ### P - Monitor 1 MAC 00220030
-**Uruchomienie** 27-02-2017 baterie 2x zwykłe R6 disconnect 01-03-2017 6:29 RU 9:10 ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 RU 03-03-2017 8:45 
+**Uruchomienie** 27-02-2017 baterie 2x zwykłe R6 
+disconnect 01-03-2017 6:29 RU 9:10, 
+ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 brak wysyłanych danych RU 03-03-2017 8:45,
 **Antena czipowa**
 ### P - Komputer 2 MAC 00220031
 **Uruchomienie** 01-03-2017 baterie 2x zwykłe R6
