@@ -1,0 +1,2 @@
+### K - Drzwi lazienki MAC 00230002
+Czujnik odczytuje, każdą zmianę swojego położenia, ale nie każda jest rejestrowana w bazie - zależy to od momentu zmiany położenia i interwału zapisu w bazie np. o 14:10 nastąpiła zmiana położenia i po kilku sekundach następuje wpis do bazy (następny wpis do bazy następuje za minutę czyli zostanie wpisana zmiana położenia z ostatniego odczytu tuż przed 14:11).
