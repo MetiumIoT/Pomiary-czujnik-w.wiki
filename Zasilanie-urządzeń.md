@@ -2,24 +2,24 @@
 ### T - mmax MAC 00210002
 ### T - mmax2 MAC 00210001
 ### T - Biurko A1 MAC 00170302
-**09-02-2017** baterie 2x alkaiczne LR03
+**09-02-2017** baterie 2x alkaiczne LR03 **03-03-2017** 2,9V
 ###T - WC A5 MAC 0017031F
-**24-01-2017** baterie akumulatory 600mAh i 2700mAh HR03 
+**24-01-2017** baterie akumulatory 600mAh i 2700mAh HR03 2,6V **03-03-2017**
 ### T - temp A8 MAC 00170383
-**29-12-2016** baterie 2x akumulatory 1000mAh 
+**29-12-2016** baterie 2x akumulatory 1000mAh **03-03-2017** 2,5V
 ### T - podłoga A9 MAC 001703CA
-**09-02-2017** baterie 2x alkaiczne R6
+**09-02-2017** baterie 2x alkaiczne R6 **03-03-2017** 2,7V
 ### T - Okno u E&R temp2 MAC 0017024C
-**09-02-2017** baterie 2x alkaiczne LR03 
+**09-02-2017** baterie 2x alkaiczne LR03 **03-03-2017** 2,9V
 ### T - Sufit A4 MAC 00170485
-**03-02-2017** baterie 2x zwykłe LR03 **24-02-2017** baterie 2x akumulatory 1000mAh HR03
+**03-02-2017** baterie 2x zwykłe LR03 **24-02-2017** baterie 2x akumulatory 1000mAh HR03 **03-03-2017** 2,6V
 ### K - mc6553 MAC 00230000
 **23-02-2017** baterie 2x zwykłe R6 
 ### test MAC 00130020
 ### T - Zielona antena MAC 00170312
-**21-02-2017** baterie 1x pastylkowa
+**21-02-2017** baterie 1x pastylkowa **03-03-2017** 2,8V
 ### T - Antena WiFi MAC 001701ED
-**21-02-2017** baterie 2x zwykłe R6 
+**21-02-2017** baterie 2x zwykłe R6 **03-03-2017** 3V
 ### P - Monitor 1 MAC 00220030
 **27-02-2017** baterie 2x zwykłe R6 
 ### P - Komputer 2 MAC 00220031
