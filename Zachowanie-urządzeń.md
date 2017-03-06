@@ -11,7 +11,37 @@
 ### T - Zielona antena MAC 00170312
 ### T - Antena WiFi MAC 001701ED
 ### P - Monitor 1 MAC 00220030
+**pomiar:**
+* jałowy:
+* podczas pracy:
+
 06-03-2017 o 12:26 czujnik zgłosił się, potem stał się nieaktywny. Przez ponad godzinę nie zgłaszał się. o 13:42 został zrestartowany i dalej działa poprawnie, przy czujniku często wyświetlany jest znak pomarańczowy (występuje nawet przy połączeniu z serwerem)
 ### P - Komputer 2 MAC 00220031
+
+**pomiar:**
+* jałowy:
+* podczas pracy:
+
 ### K - Drzwi lazienki MAC 00230002
 Czujnik zgłasza swoje położenie według interwału ustawionego w programie w module Spot - edycja
+### P - Czajnik 3 antena GSM MAC 00220034
+**pomiar:**
+* jałowy:
+* podczas pracy:
+
+### T - Czujnik temperatury MAC 001702B2
+### P - Gniazdko 4 MAC 00220035
+**pomiar:**
+* jałowy:
+* podczas pracy:
+
+### P - Gniazdko 5 MAC 00220033
+**pomiar:**
+* jałowy:
+* podczas pracy:
+
+### P - Drukarka 6 MAC 00220036
+06-03-2017  15:38 restart urządzenia
+**pomiar:**
+* jałowy:
+* podczas pracy:
