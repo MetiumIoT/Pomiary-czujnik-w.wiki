@@ -26,7 +26,7 @@
 **01-03-2017** baterie 2x zwykłe R6
 ### K - Drzwi lazienki MAC 00230002
 **02-03-2017** baterie 1x pastylkowa
-### P - Gniazdko 3 Antena GSM MAC 00220034
+### P - Czajnik 3 Antena GSM MAC 00220034
 **06-03-2017** bateria 1x akumulator 6800mAh 3,7V
 ### P - Gniazdko 4 MAC 00220035
 **06-03-2017** bateria 1x akumulator 6800mAh 3,7V
@@ -34,3 +34,5 @@
 **06-03-2017** bateria 1x pastylkowa 3V
 ### P - Gniazdko 5 MAC 00220035
 **06-03-2017** bateria 1x akumulator 6800mAh 3,7V
+### P - Drukarka 6 MAC 00220035
+**06-03-2017** bateria 2x zwykłe R6
