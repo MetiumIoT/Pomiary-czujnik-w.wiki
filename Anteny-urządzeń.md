@@ -26,9 +26,11 @@ Antena czipowa
 brak anteny
 ### K - Drzwi lazienki MAC 00230002
 Antena drut
-### P - Gniazdko 1 MAC 00220034
+### P - Gniazdko 3 MAC 00220034
 Antena GSM
-### P - Gniazdko2 MAC 00220035
+### P - Gniazdko 4 MAC 00220035
 Antena drut
 ### T - Czujnik temperatury
+Antena drut
+### P - Gniazdko 5 MAC 00220033
 Antena drut
