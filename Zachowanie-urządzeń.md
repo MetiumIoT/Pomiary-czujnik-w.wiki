@@ -42,6 +42,7 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 
 ### P - Drukarka 6 MAC 00220036
 06-03-2017  15:38 restart urządzenia
+
 **pomiar:**
 * jałowy: 1390
 * podczas pracy:
