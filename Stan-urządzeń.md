@@ -41,4 +41,4 @@ ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 brak wysyła
 ### P - Gniazdko 5 MAC 00220033 typ: ASC 712
 **Uruchomienie** 06-03-2017
 ### P - Drukarka 6  MAC 00220036 typ: ASC 712
-**Uruchomienie** 06-03-2017
+**Uruchomienie** 06-03-2017, RU 06-03-2017 15:28  
