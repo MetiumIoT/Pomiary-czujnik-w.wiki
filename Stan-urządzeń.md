@@ -32,11 +32,13 @@ ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 brak wysyła
 **Uruchomienie** 01-03-2017
 ### K - Drzwi lazienki MAC 00230002 typ: GY-271
 **Uruchomienie** 02-03-2017
-### P - Gniazdko 3 Antena GSM MAC 00220034 typ: ASC 712
+### P - Czajnik 3 Antena GSM MAC 00220034 typ: ASC 712
 **Uruchomienie** 06-03-2017
 ### P - Gniazdko 4 MAC 00220035 typ: ASC 712
 **Uruchomienie** 06-03-2017
 ### T - Czujnik temperatury MAC 001702B2 typ: DS18B20
 **Uruchomienie** 06-03-2017
 ### P - Gniazdko 5 MAC 00220033 typ: ASC 712
+**Uruchomienie** 06-03-2017
+### P - Drukarka 6  MAC 00220036 typ: ASC 712
 **Uruchomienie** 06-03-2017
