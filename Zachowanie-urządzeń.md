@@ -46,3 +46,5 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 **pomiar:**
 * jałowy: 1390
 * podczas pracy:
+
+### T - Temperatura na zewnątrz MAC 00170306
