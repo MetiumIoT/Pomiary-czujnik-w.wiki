@@ -15,7 +15,7 @@
 * jałowy:
 * podczas pracy:
 
-06-03-2017 o 12:26 czujnik zgłosił się, potem stał się nieaktywny. Przez ponad godzinę nie zgłaszał się. o 13:42 został zrestartowany i dalej działa poprawnie, przy czujniku często wyświetlany jest znak pomarańczowy (występuje nawet przy połączeniu z serwerem)
+06-03-2017 o 12:26 czujnik zgłosił się, potem stał się nieaktywny. Przez ponad godzinę nie zgłaszał się. o 13:42 został zrestartowany i dalej działa poprawnie, przy czujniku często wyświetlany jest znak pomarańczowy (występuje nawet przy połączeniu z serwerem) 07-03-2017 08:36 restart (zgłaszał tylko hello)
 ### P - Komputer 2 MAC 00220031
 
 **pomiar:**
