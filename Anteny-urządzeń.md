@@ -36,3 +36,5 @@ Antena drut
 Antena drut
 ### P - Drukarka 6 MAC 00220036
 Brak anteny
+### T - Temperatura na zewnątrz MAC 00170306
+Antena drut
