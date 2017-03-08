@@ -43,4 +43,4 @@ ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 brak wysyła
 ### P - Drukarka 6  MAC 00220036 typ: ASC 712
 **Uruchomienie** 06-03-2017, RU 06-03-2017 15:28  
 ### T - Temperatura na zewnątrz MAC 00170306
-**Uruchomienie** 07-03-2017
+**Uruchomienie** 07-03-2017, RU 08-03-2017 10:32 
