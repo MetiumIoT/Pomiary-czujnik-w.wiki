@@ -48,3 +48,4 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 * podczas pracy:
 
 ### T - Temperatura na zewnątrz MAC 00170306
+07-03-2017 9:31 ostatnie zgłoszenie czujnika po resecie 08-03-2017 10:32 czujnik się zgłasza
