@@ -41,7 +41,7 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 * podczas pracy:
 
 ### P - Drukarka 6 MAC 00220036
-06-03-2017  15:38 restart urządzenia
+06-03-2017  15:38 restart urządzenia często wyświetlany pomarańczowy znak status pomimo ciągłego połączenia z serwerem
 
 **pomiar:**
 * jałowy: 1390
