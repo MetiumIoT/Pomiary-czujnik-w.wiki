@@ -37,4 +37,4 @@
 ### P - Drukarka 6 MAC 00220035
 **06-03-2017** bateria 2x zwykłe R6
 ### T- Temperatura na zewnątrz MAC 00170306
-**07-03-2017** bateria 1x pastylkowa 3V
+**07-03-2017** bateria 1x pastylkowa 3V **11-03-2017** napięcie 2,3V **13-03-2017** wymiana baterii 3,3V
