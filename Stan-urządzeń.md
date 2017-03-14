@@ -27,7 +27,7 @@ T - temperatura K - kompas P - prąd W - wilgotność
 ### P - Monitor 1 MAC 00220030 typ: ASC 712
 **Uruchomienie** 27-02-2017 
 disconnect 01-03-2017 6:29 RU 9:10, 
-ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 brak wysyłanych danych RU 03-03-2017 8:45, 06-03-2017 12:26 brak wysyłanych danych RU 06-03-2017 13:42,  08-03-2017 17:55 ostanie zgłoszenie RU 09-03-2017 8:50, 09-03-2017 17:55 ostatnie zgłoszenie - RU 10-03-2017 8:15
+ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 brak wysyłanych danych RU 03-03-2017 8:45, 06-03-2017 12:26 brak wysyłanych danych RU 06-03-2017 13:42,  08-03-2017 17:55 ostanie zgłoszenie RU 09-03-2017 8:50, 09-03-2017 17:55 ostatnie zgłoszenie - RU 10-03-2017 8:15, 13-03-2017 22:58 ostatnie zgłoszenie RU 14-03-2017 8:26
 ### P - Komputer 2 MAC 00220031 typ: ASC 712
 **Uruchomienie** 01-03-2017
 ### K - Drzwi lazienki MAC 00230002 typ: GY-271
