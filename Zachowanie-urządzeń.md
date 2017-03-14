@@ -13,14 +13,14 @@
 ### P - Monitor 1 MAC 00220030
 **pomiar:**
 * jałowy:
-* podczas pracy:
+* podczas pracy: 57
 
 06-03-2017 o 12:26 czujnik zgłosił się, potem stał się nieaktywny. Przez ponad godzinę nie zgłaszał się. o 13:42 został zrestartowany i dalej działa poprawnie, przy czujniku często wyświetlany jest znak pomarańczowy (występuje nawet przy połączeniu z serwerem) 07-03-2017 08:36 restart (zgłaszał tylko hello) 08-03-2017 17:55 ostanie zgłoszenie restart 09-03-2017 8:50, 13-03-2017 22:58 ostatnie zgłoszenie urządzenia restart 14-03-2017 8:26
 ### P - Komputer 2 MAC 00220031
 
 **pomiar:**
 * jałowy:
-* podczas pracy:
+* podczas pracy: 908
 
 ### K - Drzwi lazienki MAC 00230002
 Czujnik zgłasza swoje położenie według interwału ustawionego w programie w module Spot - edycja
@@ -32,12 +32,12 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 ### T - Czujnik temperatury MAC 001702B2
 ### P - Gniazdko 4 MAC 00220035
 **pomiar:**
-* jałowy:
+* jałowy: 31
 * podczas pracy:
 
 ### P - Gniazdko 5 MAC 00220033
 **pomiar:**
-* jałowy:
+* jałowy:48
 * podczas pracy:
 
 ### P - Drukarka 6 MAC 00220036
