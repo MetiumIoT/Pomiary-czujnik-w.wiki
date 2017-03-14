@@ -41,7 +41,8 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 * podczas pracy:
 
 ### P - Drukarka 6 MAC 00220036
-06-03-2017  15:38 restart urządzenia często wyświetlany pomarańczowy znak status pomimo ciągłego połączenia z serwerem
+06-03-2017  15:38 restart urządzenia często wyświetlany pomarańczowy znak status pomimo ciągłego połączenia z serwerem,
+14-03-2017 wymiana,baterii ponieważ urządzenie często się rozłączało, a łączne napięcie baterii wynosiło 1,8V wymienione na zwykłe baterie R6 o łącznym napięciu 3,1V (zasilanie niezbędne do pracy urządzenia wg specyfikacji to 5V)
 
 **pomiar:**
 * jałowy: 1390
