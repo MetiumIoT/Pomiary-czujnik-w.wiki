@@ -35,6 +35,6 @@
 ### P - Gniazdko 5 MAC 00220035
 **06-03-2017** bateria 1x akumulator 6800mAh 3,7V
 ### P - Drukarka 6 MAC 00220035
-**06-03-2017** bateria 2x zwykłe R6
+**06-03-2017** bateria 2x zwykłe R6 **14-03-2017** napięcie baterii 1.8V wymiana baterii r6 zwykłe 3,1V
 ### T- Temperatura na zewnątrz MAC 00170306
 **07-03-2017** bateria 1x pastylkowa 3V **11-03-2017** napięcie 2,3V **13-03-2017** wymiana baterii 3,3V
