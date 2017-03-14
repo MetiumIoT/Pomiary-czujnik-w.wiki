@@ -1,1 +1,1 @@
-Parametry techniczne urządzeń pomiarowych
+Parametry techniczne urządzeń pomiarowych 192.168.10.29
