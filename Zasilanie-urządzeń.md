@@ -21,7 +21,7 @@
 ### T - Antena WiFi MAC 001701ED
 **21-02-2017** baterie 2x zwykłe R6 **03-03-2017** 3V
 ### P - Monitor 1 MAC 00220030
-**27-02-2017** baterie 2x zwykłe R6 
+**27-02-2017** baterie 2x zwykłe R6 3V **15-03-2017** napięcie 2,4V
 ### P - Komputer 2 MAC 00220031
 **01-03-2017** baterie 2x zwykłe R6
 ### K - Drzwi lazienki MAC 00230002
