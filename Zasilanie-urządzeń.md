@@ -3,7 +3,7 @@
 ### T - mmax2 MAC 00210001
 ### T - Biurko A1 MAC 00170302
 **09-02-2017** baterie 2x alkaiczne LR03 **03-03-2017** 2,9V
-###T - WC A5 MAC 0017031F
+### T - WC A5 MAC 0017031F
 **24-01-2017** baterie akumulatory 600mAh i 2700mAh HR03 2,6V **03-03-2017**
 ### T - temp A8 MAC 00170383
 **29-12-2016** baterie 2x akumulatory 1000mAh **03-03-2017** 2,5V
