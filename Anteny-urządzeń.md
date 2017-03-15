@@ -3,7 +3,7 @@
 ### T - mmax2 MAC 00210001
 ### T - Biurko A1 MAC 00170302
 Antena czipowa
-###T - WC A5 MAC 0017031F
+### T - WC A5 MAC 0017031F
 Antena drut
 ### T - temp A8 MAC 00170383
 Antena drut
