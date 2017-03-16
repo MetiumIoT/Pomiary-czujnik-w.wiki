@@ -7,7 +7,7 @@ T - temperatura K - kompas P - prąd W - wilgotność
 **Uruchomienie** 28-01-2017
 ### T - Biurko A1 MAC 00170302 typ: DS18B20
 **Uruchomienie** 09-02-2017
-###T - WC A5 MAC 0017031F typ: DS18B20
+### T - WC A5 MAC 0017031F typ: DS18B20
 **Uruchomienie** 09-01-2017  wymiana baterii 24-01-2017
 ### T - temp A8 MAC 00170383 typ: DS18B20
 **Uruchomienie** 29-12-2016 
