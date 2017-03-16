@@ -41,6 +41,6 @@ ostatnie połączenie 03-03-2017 1:02 ponowne hello 03-03-2017 8:30 brak wysyła
 ### P - Gniazdko 5 MAC 00220033 typ: ASC 712
 **Uruchomienie** 06-03-2017
 ### P - Drukarka 6  MAC 00220036 typ: ASC 712
-**Uruchomienie** 06-03-2017, RU 06-03-2017 15:28 , 14-03-2017 10:30 wymiana baterii
+**Uruchomienie** 06-03-2017, RU 06-03-2017 15:28 , 14-03-2017 10:30 wymiana baterii, RU 16-03-2017 11:40
 ### T - Temperatura na zewnątrz MAC 00170306
 **Uruchomienie** 07-03-2017, RU 08-03-2017 10:32, 13-03-2017 13:40 wymiana baterii
