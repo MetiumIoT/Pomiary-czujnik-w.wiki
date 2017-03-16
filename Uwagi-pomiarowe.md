@@ -14,3 +14,18 @@ pomiar:
 
 jałowy: 57
 podczas pracy:6
+
+Pomiary czujników podłączonych w tej konfiguracji wygląda następująco:
+* P - Gniazdko 4 MAC 00220035
+
+pomiar:
+
+jałowy: 57
+podczas pracy:13
+
+* P - Czajnik 3 antena GSM MAC 00220034
+
+pomiar:
+
+jałowy:55
+podczas pracy: 63541
