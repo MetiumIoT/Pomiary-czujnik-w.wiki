@@ -33,7 +33,7 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 ### P - Gniazdko 4 MAC 00220035
 **pomiar:**
 * jałowy: 31
-* podczas pracy:
+* podczas pracy: 11
 
 ### P - Gniazdko 5 MAC 00220033
 **pomiar:**
