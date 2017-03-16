@@ -45,7 +45,7 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 14-03-2017 wymiana,baterii ponieważ urządzenie często się rozłączało, a łączne napięcie baterii wynosiło 1,8V wymienione na zwykłe baterie R6 o łącznym napięciu 3,1V (zasilanie niezbędne do pracy urządzenia wg specyfikacji to 5V), 16-03-2017 10:32 ostatnie zgłoszenie  - restart 16-03-2017 11:40 napięcie 2,8V
 
 **pomiar:**
-* jałowy: 1390
+* jałowy: 71
 * podczas pracy:
 
 ### T - Temperatura na zewnątrz MAC 00170306
