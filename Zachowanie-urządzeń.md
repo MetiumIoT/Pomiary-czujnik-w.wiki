@@ -19,8 +19,8 @@
 ### P - Komputer 2 MAC 00220031
 
 **pomiar:**
-* jałowy:
-* podczas pracy: 908
+* jałowy: 57
+* podczas pracy: 774
 
 ### K - Drzwi lazienki MAC 00230002
 Czujnik zgłasza swoje położenie według interwału ustawionego w programie w module Spot - edycja
@@ -28,7 +28,7 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 17-03-2017 został zamieniony miejscami z drukarką 6, od 9:55 do ok 10:20 do bazy zapisywane były pomiary podwójnie lub potrójnie, przy suszarce ustawionej na pełną moc( 2300w) czujnik przekazuje informację knock i nie przekazuje danych z tego pomiaru, ustawiona suszarka na połowę mocy wentylatora i zimne powietrze urządzenie wskazuje wartości odpowiednie do stanu mierzonego zjawiska 
 **pomiar:**
 * jałowy:57-71
-* podczas pracy: 8900-16000
+* podczas pracy: 8900-16000, 774 na podłączonym komputerze
 
 ### T - Czujnik temperatury MAC 001702B2
 ### P - Gniazdko 4 MAC 00220035
