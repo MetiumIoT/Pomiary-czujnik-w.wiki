@@ -24,10 +24,11 @@
 
 ### K - Drzwi lazienki MAC 00230002
 Czujnik zgłasza swoje położenie według interwału ustawionego w programie w module Spot - edycja
-### P - Czajnik 3 antena GSM MAC 00220034 17-03-2017 został zamieniony miejscami z drukarką 6, od 9:55 do ok 10:20 do bazy zapisywane były pomiary podwójnie lub potrójnie
+### P - Czajnik 3 antena GSM MAC 00220034 
+17-03-2017 został zamieniony miejscami z drukarką 6, od 9:55 do ok 10:20 do bazy zapisywane były pomiary podwójnie lub potrójnie, przy suszarce ustawionej na pełną moc( 2300w) czujnik przekazuje informację knock i nie przekazuje danych z tego pomiaru, ustawiona suszarka na połowę mocy wentylatora i zimne powietrze urządzenie wskazuje wartości odpowiednie do stanu mierzonego zjawiska 
 **pomiar:**
-* jałowy:
-* podczas pracy:
+* jałowy:57-71
+* podczas pracy: 8900-16000
 
 ### T - Czujnik temperatury MAC 001702B2
 ### P - Gniazdko 4 MAC 00220035
