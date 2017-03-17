@@ -24,7 +24,7 @@
 
 ### K - Drzwi lazienki MAC 00230002
 Czujnik zgłasza swoje położenie według interwału ustawionego w programie w module Spot - edycja
-### P - Czajnik 3 antena GSM MAC 00220034
+### P - Czajnik 3 antena GSM MAC 00220034 17-03-2017 został zamieniony miejscami z drukarką 6, od 9:55 do ok 10:20 do bazy zapisywane były pomiary podwójnie lub potrójnie
 **pomiar:**
 * jałowy:
 * podczas pracy:
@@ -42,11 +42,11 @@ Czujnik zgłasza swoje położenie według interwału ustawionego w programie w 
 
 ### P - Drukarka 6 MAC 00220036
 06-03-2017  15:38 restart urządzenia często wyświetlany pomarańczowy znak status pomimo ciągłego połączenia z serwerem,
-14-03-2017 wymiana,baterii ponieważ urządzenie często się rozłączało, a łączne napięcie baterii wynosiło 1,8V wymienione na zwykłe baterie R6 o łącznym napięciu 3,1V (zasilanie niezbędne do pracy urządzenia wg specyfikacji to 5V), 16-03-2017 10:32 ostatnie zgłoszenie  - restart 16-03-2017 11:40 napięcie 2,8V
+14-03-2017 wymiana,baterii ponieważ urządzenie często się rozłączało, a łączne napięcie baterii wynosiło 1,8V wymienione na zwykłe baterie R6 o łącznym napięciu 3,1V (zasilanie niezbędne do pracy urządzenia wg specyfikacji to 5V), 16-03-2017 10:32 ostatnie zgłoszenie  - restart 16-03-2017 11:40 napięcie 2,8V 17-03-2017 czujnik został podłączony do czajnika - w chwili załączenia czajnika wartości przesyłane do bazy nie ulegały zmianom wg faktycznego stanu poboru prądu, czyli zachowuje się w sposób nie przywidywalny
 
 **pomiar:**
 * jałowy: 71
-* podczas pracy:
+* podczas pracy:??
 
 ### T - Temperatura na zewnątrz MAC 00170306
 07-03-2017 9:31 ostatnie zgłoszenie czujnika po resecie 08-03-2017 10:32 czujnik się zgłasza 11-03-2017 17:37 ostatnie zgłoszenie czujnika 13-03-2017 wymieniona bateria (3,3V), ponieważ wcześniejsza bateria miała 2,3V urządzenie pracuje w zakresie od 3V
