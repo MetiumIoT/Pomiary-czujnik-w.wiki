@@ -51,6 +51,8 @@ Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *27-02-2017* | `baterie 2x zwykłe R6` | **3V**
 *15-03-2017* | `baterie 2x zwykłe R6` | **2,4V**
+*20-03-2017* | `baterie 2x zwykłe R6` | **1,4V**
+*20-03-2017* | `baterie 2x zwykłe R6(wymiana)` | **2,4V**
 ### P - Komputer 2 MAC 00220031
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
