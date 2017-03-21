@@ -1,0 +1,10 @@
+**Pomiary jałowe:**
+
+Urządzenie | ** | 20-03-2017 | **
+--- | --- | --- | ---
+P - Monitor 1 MAC 00220030 | 9 | 18 | **
+P - Komputer 2 MAC 00220031 | 57 | 25 | **
+P - Czajnik 3 antena GSM MAC 00220034 | 57-71 | ** | ** 
+P - Gniazdko 4 MAC 00220035 | 31 | 6 | ** | ** 
+P - Gniazdko 5 MAC 00220033 | 48 | 35 | ** | ** 
+P - Drukarka 6 MAC 00220036 | 71 | 20 | ** | ** 
