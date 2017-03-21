@@ -1,5 +1,10 @@
-* **DS18B20** czujnik temperatury  urządzenie wykorzystywane do pomiarów temperatury to cyfrowy. Napięcie potrzebne do działania urządzenia to 3,0 - 5,5V, przez co czujnik może być zasilany ze zwykłych baterii lub poprzez  port USB. Zakres pomiarów jakie może wykonywać te urządzenie mieści się w przedziale od -55 st.C do 125 st.C, natomiast w zakresie od -10 st.C do 85 st.C dokładność pomiarowa wynosi ok. 0,5 st.C. Czujnik posiada wodoszczelną obudowę.
-* **MAX6675** moduł pozwalającym wykonać pomiar temperatury. Jego główną zaletą jest to, że umożliwia zmierzyć ekstremalnie wysoką temperaturę. Zakres pomiarowy tego urządzenia mieści się od 0 st.C do 1024 st.C . Do wykonywania pomiarów potrzebna jest termopara, która bezpośrednio mierzy temperaturę i przekazuje informację dalej do urządzenia. Napięcie wymagane do zasilania to 5V.
-* **YL-69** - zestaw składający się z modułu głównego, sondy pomiarowej, pozwala zmierzyć poziom wilgotności gruntu. Należy umieścić sondę w glebie. Urządzenie przekazuje informacje o wysokim lub niskim stanie wilgoci. Zasilanie potrzebne do pracy urządzenia 3,3-5V.
-* **ASC 712**  moduł pozwala zbadać przepływ prądu zmiennego.Urządzenie  do pomiarów wykorzystuje efekt halla i zakres pomiaru natężenie mieści się w przedziale od 0-30A. Napięcie niezbędne do pracy tego urządzenia to 5V.
+
 * **GY-271** moduł służy do pomiaru pola magnetycznego, czyli jest to kompas. Przekazuje 3 informacje swojego położenia ( mierzy je w trzech osiach x,y,z). Urządzenie charakteryzuje się niewielkimi rozmiarami i dzięki niskiemu poborowi prądu może pracować nieprzerwanie przez długi czas.
+
+nazwa | rodzaj pomiaru | zakres pomiaru | zasilanie | opis\dodatkowe informacje
+--- | --- | --- | --- | ---
+DS18B20 | temperatura | -55 st.C do 125 st.C | 3,0 - 5,5V | czujnik może być zasilany ze zwykłych baterii lub poprzez  port USB, w zakresie od -10 st.C do 85 st.C dokładność pomiarowa wynosi ok. 0,5 st.C. Czujnik posiada wodoszczelną obudowę.
+MAX6675 | temperatura | 0 st.C do 1024 st.C | 5V | Jego główną zaletą jest to, że umożliwia zmierzyć ekstremalnie wysoką temperaturę.  Do wykonywania pomiarów potrzebna jest termopara, która bezpośrednio mierzy temperaturę i przekazuje informację dalej do urządzenia. 
+YL-69 | wilgotność gruntu | --- | 3,3-5V | zestaw składający się z modułu głównego, sondy pomiarowej. Należy umieścić sondę w glebie. Urządzenie przekazuje informacje o wysokim lub niskim stanie wilgoci.
+ASC 712 | natężenie prądu zmiennego | 0-20A | 5V | Urządzenie  do pomiarów wykorzystuje efekt halla.
+GY-271 | pole magnetycznege (kompas) | położenie w osiach x,y,z | 3-5V | Urządzenie charakteryzuje się niewielkimi rozmiarami i dzięki niskiemu poborowi prądu może pracować nieprzerwanie przez długi czas.
