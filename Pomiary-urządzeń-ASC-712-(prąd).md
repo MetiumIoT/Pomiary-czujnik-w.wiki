@@ -8,6 +8,10 @@ P - Czajnik 3 antena GSM MAC 00220034 | 57-71 | ** | **
 P - Gniazdko 4 MAC 00220035 | 31 | 6 | ** | ** 
 P - Gniazdko 5 MAC 00220033 | 48 | 35 | ** | ** 
 P - Drukarka 6 MAC 00220036 | 71 | 20 | ** | ** 
+P - Gniazdko 7 WIFI MAC 00220038 | ** | ** | ** | ** 
+P - Gniazdko 8 MAC 00220038 | ** | ** | ** | ** 
+
+
 
 **Pomiary podczas pracy:**
 
@@ -19,3 +23,7 @@ P - Czajnik 3 antena GSM MAC 00220034 | 774 | 669 | **
 P - Gniazdko 4 MAC 00220035 | 11 | ** | ** | ** 
 P - Gniazdko 5 MAC 00220033 | ** | ** | ** | ** 
 P - Drukarka 6 MAC 00220036 | ** | ** | ** | ** 
+P - Gniazdko 7 WIFI MAC 00220038 | ** | ** | ** | ** 
+P - Gniazdko 8 MAC 00220038 | ** | ** | ** | ** 
+
+
