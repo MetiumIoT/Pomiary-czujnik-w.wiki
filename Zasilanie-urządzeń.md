@@ -95,4 +95,4 @@ Data | rodzaj zasilania | napięcie
 
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
-*21-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,4V**
+*21-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,5V**
