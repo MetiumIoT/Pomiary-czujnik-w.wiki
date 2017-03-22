@@ -12,7 +12,7 @@ T - Sufit A4 MAC 00170485 | Antena drut
 K - mc6553 MAC 00230000 | brak anteny
 test MAC 00130020
 T - Zielona antena MAC 00170312 | Antena płytkowa
-T - Antena WiFi MAC 001701ED | Antena pionowa
+T - Antena WiFi MAC 001701ED | Antena pionowa (długa) 
 P - Monitor 1 MAC 00220030 | Antena czipowa
 P - Komputer 2 MAC 00220031 | brak anteny
 K - Drzwi lazienki MAC 00230002 | Antena drut
@@ -23,3 +23,5 @@ P - Gniazdko 5 MAC 00220033 | Antena drut
 P - Drukarka 6 MAC 00220036 | Brak anteny
 T - Temperatura na zewnątrz MAC 00170306 | Antena drut
 K - Kompas samochodowy 3 MAC 00230003 | brak anteny
+P - Gniazdko 7 WIFI MAC 00220038 | Antena pionowa (krótka)	
+P - Gniazdko 8 MAC 00220038 | Antena płytkowa
