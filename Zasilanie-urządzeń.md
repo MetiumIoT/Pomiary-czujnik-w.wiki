@@ -95,4 +95,16 @@ Data | rodzaj zasilania | napięcie
 
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
-*21-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,5V**
+*22-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,5V**
+
+### P - Gniazdko 7 WIFI MAC 00220038	
+
+Data | rodzaj zasilania | napięcie
+--- | --- | ---
+*22-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,5V**
+	
+### P - Gniazdko 8 MAC 00220038
+
+Data | rodzaj zasilania | napięcie
+--- | --- | ---
+*22-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,5V**
