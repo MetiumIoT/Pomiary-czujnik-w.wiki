@@ -136,7 +136,7 @@ data zdarzenia | opis stanu
 14-03-2017 | 10:30 wymiana baterii
 16-03-2017 | 11:40 restart
 
-### T - Temperatura na zewnątrz MAC 00170306
+### T - Temperatura na zewnątrz MAC 00170306 typ: DS18B20
 
 data zdarzenia | opis stanu
 --- | --- 
@@ -145,7 +145,7 @@ data zdarzenia | opis stanu
 13-03-2017 | 13:40 wymiana baterii
 
 
-### K - Kompas samochodowy 3 MAC 00230003
+### K - Kompas samochodowy 3 MAC 00230003 typ: HMC 5883L
 
 data zdarzenia | opis stanu
 --- | --- 
