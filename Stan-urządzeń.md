@@ -143,3 +143,10 @@ data zdarzenia | opis stanu
 07-03-2017 | Uruchomienie
 08-03-2017 | 10:32 restart
 13-03-2017 | 13:40 wymiana baterii
+
+
+### K - Kompas samochodowy 3 MAC 00230003
+
+data zdarzenia | opis stanu
+--- | --- 
+21-03-2017 | Uruchomienie
