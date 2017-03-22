@@ -1,6 +1,4 @@
 
-* **GY-271** moduł służy do pomiaru pola magnetycznego, czyli jest to kompas. Przekazuje 3 informacje swojego położenia ( mierzy je w trzech osiach x,y,z). Urządzenie charakteryzuje się niewielkimi rozmiarami i dzięki niskiemu poborowi prądu może pracować nieprzerwanie przez długi czas.
-
 nazwa | rodzaj pomiaru | zakres pomiaru | zasilanie | opis\dodatkowe informacje
 --- | --- | --- | --- | ---
 DS18B20 | temperatura | -55 st.C do 125 st.C | 3,0 - 5,5V | czujnik może być zasilany ze zwykłych baterii lub poprzez  port USB, w zakresie od -10 st.C do 85 st.C dokładność pomiarowa wynosi ok. 0,5 st.C. Czujnik posiada wodoszczelną obudowę.
