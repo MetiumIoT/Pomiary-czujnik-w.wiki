@@ -55,3 +55,5 @@ data zdarzenia | opis zdarzenia/zachowania
 13-03-2017 | wymieniona bateria (3,3V), ponieważ wcześniejsza bateria miała 2,3V urządzenie pracuje w zakresie od 3V
 
 ### K - Kompas samochodowy 3 MAC 00230003
+### P - Gniazdko 7 WIFI MAC 00220038		
+### P - Gniazdko 8 MAC 00220038
