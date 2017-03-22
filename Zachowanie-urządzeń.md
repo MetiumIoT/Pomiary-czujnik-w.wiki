@@ -7,7 +7,7 @@
 ### T - podłoga A9 MAC 001703CA
 ### T - Okno u E&R temp2 MAC 0017024C
 ### T - Sufit A4 MAC 00170485
-### K - mc6553 MAC 00230000
+### K - Szuflada 1 MAC 00230000
 ### T - Zielona antena MAC 00170312
 ### T - Antena WiFi MAC 001701ED
 ### P - Monitor 1 MAC 00220030
@@ -22,7 +22,7 @@ data zdarzenia | opis zdarzenia/zachowania
 14-03-2017 | 8:26 restart
 
 ### P - Komputer 2 MAC 00220031
-### K - Drzwi lazienki MAC 00230002
+### K - Drzwi lazienki 2 MAC 00230002
 Czujnik zgłasza swoje położenie według interwału ustawionego w programie w module Spot - edycja
 ### P - Czajnik 3 antena GSM MAC 00220034 
 
@@ -53,3 +53,5 @@ data zdarzenia | opis zdarzenia/zachowania
 08-03-2017 | po resecie 10:32 czujnik się zgłasza
 11-03-2017 | 17:37 ostatnie zgłoszenie czujnika
 13-03-2017 | wymieniona bateria (3,3V), ponieważ wcześniejsza bateria miała 2,3V urządzenie pracuje w zakresie od 3V
+
+### K - Kompas samochodowy 3 MAC 00230003
