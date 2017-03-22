@@ -6,3 +6,4 @@ MAX6675 | temperatura | 0 st.C do 1024 st.C | 5V | Jego główną zaletą jest t
 YL-69 | wilgotność gruntu | --- | 3,3-5V | zestaw składający się z modułu głównego, sondy pomiarowej. Należy umieścić sondę w glebie. Urządzenie przekazuje informacje o wysokim lub niskim stanie wilgoci.
 ASC 712 | natężenie prądu zmiennego | 0-20A | 5V | Urządzenie  do pomiarów wykorzystuje efekt halla.
 GY-271 | pole magnetycznege (kompas) | położenie w osiach x,y,z | 3-5V | Urządzenie charakteryzuje się niewielkimi rozmiarami i dzięki niskiemu poborowi prądu może pracować nieprzerwanie przez długi czas.
+HMC 5883L | pole magnetyczne (kompas) | położenie w osiach x,y,z (konfigurowalne) | 3-5V | Rozdzielczość: 12 bitów dla każdej osi - 2 mili gaus Zakres pomiarowe (konfigurowalne): ±8 gaus Wprowadzenia: złącza goldpin raster 2,54 mm Wymiary płytki: 14 x 13 mm
