@@ -90,3 +90,9 @@ Data | rodzaj zasilania | napięcie
 *07-03-2017* | `bateria 1x pastylkowa` | **3V**
 *11-03-2017* | `bateria 1x pastylkowa` | **2,3V**
 *13-03-2017* | `bateria 1x pastylkowa(wymiana)` | **3,3V**
+
+### K - Kompas samochodowy 3 MAC 00230003
+
+Data | rodzaj zasilania | napięcie
+--- | --- | ---
+*21-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,4V**
