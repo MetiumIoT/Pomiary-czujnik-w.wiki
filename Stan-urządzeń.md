@@ -150,3 +150,15 @@ data zdarzenia | opis stanu
 data zdarzenia | opis stanu
 --- | --- 
 21-03-2017 | Uruchomienie
+
+### P - Gniazdko 7 WIFI MAC 00220038
+
+data zdarzenia | opis stanu
+--- | --- 
+22-03-2017 | Uruchomienie
+
+### P - Gniazdko 8 MAC 00220038
+
+data zdarzenia | opis stanu
+--- | --- 
+22-03-2017 | Uruchomienie
