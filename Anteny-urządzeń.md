@@ -22,3 +22,4 @@ T - Czujnik temperatury | Antena drut
 P - Gniazdko 5 MAC 00220033 | Antena drut
 P - Drukarka 6 MAC 00220036 | Brak anteny
 T - Temperatura na zewnątrz MAC 00170306 | Antena drut
+K - Kompas samochodowy 3 MAC 00230003 | brak anteny
