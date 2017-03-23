@@ -26,6 +26,7 @@ Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *09-02-2017* | `baterie 2x alkaiczne LR03` | ****
 *03-03-2017* | `baterie 2x alkaiczne LR03` | **2,9V**
+*23-03-2017* | `baterie 2x alkaiczne LR03` | **2,8V**
 ### T - Sufit A4 MAC 00170485
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
@@ -41,11 +42,13 @@ Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *21-02-2017* | `baterie 1x pastylkowa` | ****
 *03-03-2017* | `baterie 1x pastylkowa` | **2,8V**
+*23-03-2017* | `baterie 1x pastylkowa` | **2,8V**
 ### T - Antena WiFi MAC 001701ED
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *21-02-2017* | `baterie 2x zwykłe R6` | ****
 *03-03-2017* | `baterie 2x zwykłe R6` | **3V**
+*23-03-2017* | `baterie 2x zwykłe R6` | **2,8V**
 ### P - Monitor 1 MAC 00220030
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
