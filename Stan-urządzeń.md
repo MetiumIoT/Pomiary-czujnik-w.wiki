@@ -46,7 +46,7 @@ data zdarzenia | opis stanu
 data zdarzenia | opis stanu
 --- | --- 
 09-02-2017 | Uruchomienie
-23-03-2017 | restart
+23-03-2017 | 10:56 restart
 
 ### T - Sufit A4 MAC 00170485 typ: DS18B20
 
