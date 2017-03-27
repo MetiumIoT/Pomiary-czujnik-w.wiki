@@ -16,6 +16,7 @@ Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *29-12-2016* | `baterie 2x akumulatory 1000mAh` | ****
 *03-03-2017* | `baterie 2x akumulatory 1000mAh` | **2,5V**
+*27-03-2017* | `baterie 2x akumulatory 1000mAh(nie działa)` | **1,2V**
 ### T - podłoga A9 MAC 001703CA
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
@@ -56,6 +57,7 @@ Data | rodzaj zasilania | napięcie
 *15-03-2017* | `baterie 2x zwykłe R6` | **2,4V**
 *20-03-2017* | `baterie 2x zwykłe R6` | **1,4V**
 *20-03-2017* | `baterie 2x zwykłe R6(wymiana)` | **2,4V**
+*20-03-2017* | `baterie 2x zwykłe R6(nie działa)` | **1,2V**
 ### P - Komputer 2 MAC 00220031
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
@@ -80,6 +82,8 @@ Data | rodzaj zasilania | napięcie
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *06-03-2017* | `bateria 1x akumulator 6800mAh` | **3,7V**
+*27-03-2017* | `bateria 1x akumulator 6800mAh(wymiana)` | **1,6V**
+*27-03-2017* | `bateria 1x akumulator 6800mAh` | **3,7V**
 ### P - Drukarka 6 MAC 00220035
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
