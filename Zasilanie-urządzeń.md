@@ -16,7 +16,8 @@ Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *29-12-2016* | `baterie 2x akumulatory 1000mAh` | ****
 *03-03-2017* | `baterie 2x akumulatory 1000mAh` | **2,5V**
-*27-03-2017* | `baterie 2x akumulatory 1000mAh(nie działa)` | **1,2V**
+*27-03-2017* | `baterie 2x akumulatory 1000mAh` | **1,2V**
+*27-03-2017* | `baterie 2x akumulatory 1000mAh(wymiana)` | **2,7V**
 ### T - podłoga A9 MAC 001703CA
 Data | rodzaj zasilania | napięcie
 --- | --- | ---
