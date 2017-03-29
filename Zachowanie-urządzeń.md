@@ -57,3 +57,6 @@ data zdarzenia | opis zdarzenia/zachowania
 ### K - Kompas samochodowy 3 MAC 00230003
 ### P - Gniazdko 7 WIFI MAC 00220038		
 ### P - Gniazdko 8 MAC 00220038
+### T- Czujnik temperatury 3 MAC 001705E2
+### T- Czujnik temperatury 4 MAC 001705DF
+### T- Czujnik temperatury 5 MAC 00170488
