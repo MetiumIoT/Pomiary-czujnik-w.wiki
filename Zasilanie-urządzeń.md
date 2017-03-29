@@ -117,12 +117,6 @@ Data | rodzaj zasilania | napięcie
 --- | --- | ---
 *22-03-2017* | `bateria 2x akumulator 800mAh HR03` | **2,5V**
 
-### T- Czujnik temperatury 3 
-
-Data | rodzaj zasilania | napięcie
---- | --- | ---
-*28-03-2017* | `bateria 2x alkaiczne LR03` | **2,5V**
-
 ### T- Czujnik temperatury 3 MAC 001705E2
 
 Data | rodzaj zasilania | napięcie
