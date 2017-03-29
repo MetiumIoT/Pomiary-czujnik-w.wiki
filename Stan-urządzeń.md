@@ -163,3 +163,17 @@ data zdarzenia | opis stanu
 data zdarzenia | opis stanu
 --- | --- 
 22-03-2017 | Uruchomienie
+
+### T- Czujnik temperatury 3 MAC 001705E2
+
+data zdarzenia | opis stanu
+--- | --- 
+28-03-2017 | Uruchomienie
+
+### T- Czujnik temperatury 4 MAC 001705DF
+
+data zdarzenia | opis stanu
+--- | --- 
+28-03-2017 | Uruchomienie
+
+### T- Czujnik temperatury 5 MAC 00170488
