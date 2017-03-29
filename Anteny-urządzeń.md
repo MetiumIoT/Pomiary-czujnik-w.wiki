@@ -25,3 +25,6 @@ T - Temperatura na zewnątrz MAC 00170306 | Antena drut
 K - Kompas samochodowy 3 MAC 00230003 | brak anteny
 P - Gniazdko 7 WIFI MAC 00220038 | Antena pionowa (krótka)	
 P - Gniazdko 8 MAC 00220038 | Antena płytkowa
+T- Czujnik temperatury 3 MAC 001705E2 | brak anteny
+T- Czujnik temperatury 4 MAC 001705DF | brak anteny
+T- Czujnik temperatury 5 MAC 00170488 | brak anteny
