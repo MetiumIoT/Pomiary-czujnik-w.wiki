@@ -37,14 +37,7 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x zwykłe Rocket LR03` | *03-02-2017* | **3V** | *03-03-2017* | brak | 200 | brak 
-`baterie 2x akumulatory 1000mAh Warta HR03`| *03-02-2017* | **2,6V**| brak | 200 |brak
-
-
-### K - mc6553 MAC 00230000
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket R6` | *23-03-2017* | **3V** | brak | brak | 200 | brak 
+`baterie 2x akumulatory 1000mAh Warta HR03`| *03-02-2017* | **2,6V**| brak | brak | 200 | brak
 
 ### test MAC 00130020
 ### T - Zielona antena MAC 00170312
@@ -59,11 +52,61 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x zwykłe Rocket R6` | *21-02-2017* | **3V** | brak | brak | 200 | *03-03-2017* **3V** *23-03-2017* **2,8V**
 
+### T - Czujnik temperatury MAC 001702B2
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`baterie 1x pastylkowa chińska` | *06-03-2017* | **3V** | brak | brak | 200 | brak
+
+
+### T- Temperatura na zewnątrz MAC 00170306
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`baterie 1x pastylkowa chińska` | *07-03-2017* | **3V** | *11-03-2017* | **2,3V** | 200 | brak
+`baterie 1x pastylkowa chińska` | *13-03-2017* | **3,3V** | brak | brak | 200 | brak
+	
+### T- Czujnik temperatury 3 MAC 001705E2
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | brak | brak | 200 | brak
+
+### T- Czujnik temperatury 4 MAC 001705DF
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | brak | brak | 200 | brak
+
+### T- Czujnik temperatury 5 MAC 00170488
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x ` | *brak* | **brak** | brak | brak | 200 | brak
+
+### K - mc6553 MAC 00230000
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`baterie 2x zwykłe Rocket R6` | *23-03-2017* | **3V** | brak | brak | 200 | brak 
+
+### K - Drzwi lazienki MAC 00230002
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`baterie 1x pastylkowa chińska` | *02-03-2017* | **3V** | brak | brak | 200 | brak
+
+### K - Kompas samochodowy 3 MAC 00230003
+
+Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | brak | brak | 200 | brak
+
 ### P - Monitor 1 MAC 00220030
 
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket R6` | *27-02-2017* | **3V** | brak | brak | 200 | *15-03-2017*  **2,4V** *20-03-2017*  **1,4V**
+`baterie 2x zwykłe Rocket R6` | *27-02-2017* | **3V** | *20-03-2017* | **1,4V** | 200 | *15-03-2017*  **2,4V**   
 `baterie 2x zwykłe Rocket R6` | *20-03-2017* | **2,4V** | *20-03-2017* | **1,2V** | 200 | brak
  
 ### P - Komputer 2 MAC 00220031
@@ -72,11 +115,6 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x zwykłe Rocket R6` | *01-03-2017* | **3V** | brak | brak | 200 | brak
 
-### K - Drzwi lazienki MAC 00230002
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`baterie 1x pastylkowa chińska` | *02-03-2017* | **3V** | brak | brak | 200 | brak
 
 ### P - Czajnik 3 Antena GSM MAC 00220034
 
@@ -90,11 +128,6 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 --- | --- | --- | --- | --- | --- | ---
 `bateria 1x akumulator UitraFlrc 6800mAh` | *06-03-2017* | **3,7V** | brak | brak | 200 | brak
 
-### T - Czujnik temperatury MAC 001702B2
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`baterie 1x pastylkowa chińska` | *06-03-2017* | **3V** | brak | brak | 200 | brak
 
 ### P - Gniazdko 5 MAC 00220035
 
@@ -111,19 +144,6 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 `bateria 2x zwykłe Rocket R6` | *06-03-2017* | **3,V** | *14-03-2017* | **1,8V** | 200 | brak
 `bateria 2x zwykłe Rocket R6` | *14-03-2017* | **3,1V** | *16-03-2017* | **2,8V** | 200 | brak
 
-### T- Temperatura na zewnątrz MAC 00170306
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`baterie 1x pastylkowa chińska` | *07-03-2017* | **3V** | *11-03-2017* | **2,3V** | 200 | brak
-`baterie 1x pastylkowa chińska` | *13-03-2017* | **3,3V** | brak | brak | 200 | brak
-
-### K - Kompas samochodowy 3 MAC 00230003
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | brak | brak | 200 | brak
-
 ### P - Gniazdko 7 WIFI MAC 00220038	
 
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
@@ -135,26 +155,3 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `bateria 2x akumulator GP 800mAh  HR03` | *22-03-2017* | **2,5V** | brak | brak | 200 | brak
-	
-### T- Czujnik temperatury 3 MAC 001705E2
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | brak | brak | 200 | brak
-
-### T- Czujnik temperatury 4 MAC 001705DF
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | brak | brak | 200 | brak
-
-### T- Czujnik temperatury 5 MAC 00170488
-
-### T- Czujnik temperatury 3 MAC 001705E2
-
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
---- | --- | --- | --- | --- | --- | ---
-`bateria 2x ` | *brak* | **brak** | brak | brak | 200 | brak
-
-
-
