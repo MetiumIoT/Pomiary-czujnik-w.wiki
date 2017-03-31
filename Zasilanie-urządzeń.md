@@ -1,6 +1,17 @@
+## Wilgotność
+
 ### W - hx 711 MAC 00190000
-### T - mmax MAC 00210002
-### T - mmax2 MAC 00210001
+
+## Testowy
+
+### X - test MAC 00130020
+
+## Temperatura termopar
+### TP - mmax MAC 00210002
+### TP - mmax2 MAC 00210001
+
+## Temperatura
+
 ### T - Biurko A1 MAC 00170302
 
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
@@ -39,7 +50,6 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 `baterie 2x zwykłe Rocket LR03` | *03-02-2017* | **3V** | *03-03-2017* | brak | 200 | brak 
 `baterie 2x akumulatory 1000mAh Warta HR03`| *03-02-2017* | **2,6V**| brak | brak | 200 | brak
 
-### test MAC 00130020
 ### T - Zielona antena MAC 00170312
 
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
@@ -84,6 +94,8 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 --- | --- | --- | --- | --- | --- | ---
 `bateria 2x ` | *brak* | **brak** | brak | brak | 200 | brak
 
+## Kompas
+
 ### K - mc6553 MAC 00230000
 
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
@@ -101,6 +113,8 @@ Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | w
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | brak | brak | 200 | brak
+
+## Prąd
 
 ### P - Monitor 1 MAC 00220030
 
