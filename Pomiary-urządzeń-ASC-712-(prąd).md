@@ -15,7 +15,7 @@ P - Gniazdko 8 MAC 00220038 | ** | ** | ** | **
 
 **Pomiary podczas pracy:**
 
-Urządzenie | ** | 20-03-2017 | **
+Urządzenie | ** | 20-03-2017 | 28-03-2017
 --- | --- | --- | ---
 P - Monitor 1 MAC 00220030 | 57 | ** | **
 P - Komputer 2 MAC 00220031 | 774 | ** | **
