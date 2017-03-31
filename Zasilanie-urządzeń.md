@@ -16,29 +16,29 @@
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3,1V** | nadal | brak | 200 | **
+`baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3,1V** | nadal | brak | 10 | **
 
 ### T - WC A5 MAC 0017031F
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie akumulatory 600mAh Camelion i 2700mAh Songpus HR03`| 24-01-2017 | **3V** | nadal | brak | 200 | pomiar dnia *03-03-2017* *2,6V*
+`baterie akumulatory 600mAh Camelion i 2700mAh Songpus HR03`| 24-01-2017 | **3V** | nadal | brak | 10 | pomiar dnia *03-03-2017* *2,6V*
 
 ### T - temp A8 MAC 00170383
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x akumulatory Warta 1000mAh` | *29-12-2016* | **3V** | *27-03-2017* | **1,2V** | 200 | pomiar dnia *03-03-2017*  **2,5V** 
-`baterie 2x akumulatory Warta 1000mAh` | *27-03-2017* | **2,7V** | nadal | brak | 200 | **
+`baterie 2x akumulatory Warta 1000mAh` | *29-12-2016* | **3V** | *27-03-2017* | **1,2V** | 11 | pomiar dnia *03-03-2017*  **2,5V** 
+`baterie 2x akumulatory Warta 1000mAh` | *27-03-2017* | **2,7V** | nadal | brak | 11 | **
 
 ### T - podłoga A9 MAC 001703CA
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x alkaiczne Powermaker R6` | *09-02-2017* | **3V** | nadal | brak | 200 | pomiar dnia *03-03-2017* **2,7V**
+`baterie 2x alkaiczne Powermaker R6` | *09-02-2017* | **3V** | nadal | brak | 10 | pomiar dnia *03-03-2017* **2,7V**
 
 ### T - Okno u E&R temp2 MAC 0017024C
 
@@ -106,12 +106,11 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 ## Kompas
 
-### K - mc6553 MAC 00230000
-
+### K - Szuflada 1  mc6553 MAC 00230000
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket R6` | *23-03-2017* | **3V** | nadal | brak | 200 | brak 
+`baterie 2x zwykłe Rocket R6` | *23-03-2017* | **3V** | nadal |1 | 200 | brak 
 
 ### K - Drzwi lazienki MAC 00230002
 
@@ -145,27 +144,27 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 1x akumulator 6800mAh` | *06-03-2017* | **3,7V** | nadal | brak | 200 | brak
+`bateria 1x akumulator 6800mAh` | *06-03-2017* | **3,7V** | nadal | brak | 11 | brak
 
 ### P - Gniazdko 4 MAC 00220035
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 1x akumulator UitraFlrc 6800mAh` | *06-03-2017* | **3,7V** | nadal | brak | 200 | brak
+`bateria 1x akumulator UitraFlrc 6800mAh` | *06-03-2017* | **3,7V** | nadal | brak | 12 | brak
 
 ### P - Gniazdko 5 MAC 00220035
 
 Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `bateria 1x akumulator  6800mAh` | *06-03-2017* | **3,7V** | *27-03-2017* | **1,6V** | 200 | brak
-`bateria 1x akumulator  6800mAh` | *27-03-2017* | **3,7V** | nadal | brak | 200 | brak
+`bateria 1x akumulator  6800mAh` | *27-03-2017* | **3,7V** | nadal | brak | 11 | brak
 
 ### P - Drukarka 6 MAC 00220035
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x zwykłe Rocket R6` | *06-03-2017* | **3,V** | *14-03-2017* | **1,8V** | 200 | brak
-`bateria 2x zwykłe Rocket R6` | *14-03-2017* | **3,1V** | *16-03-2017* | **2,8V** | 200 | brak
+`bateria 2x zwykłe Rocket R6` | *06-03-2017* | **3,V** | *14-03-2017* | **1,8V** | 12 | brak
+`bateria 2x zwykłe Rocket R6` | *14-03-2017* | **3,1V** | *16-03-2017* | **2,8V** | 12 | brak
 
 ### P - Gniazdko 7 WIFI MAC 00220038	
 
