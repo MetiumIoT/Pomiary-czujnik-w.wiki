@@ -1,6 +1,6 @@
 ### W - hx 711 MAC 00190000
-### T - mmax MAC 00210002
-### T - mmax2 MAC 00210001
+### TP - mmax MAC 00210002
+### TP- mmax2 MAC 00210001
 ### T - Biurko A1 MAC 00170302
 ### T - WC A5 MAC 0017031F
 ### T - temp A8 MAC 00170383
@@ -9,6 +9,10 @@
 ### T - Sufit A4 MAC 00170485
 ### K - Szuflada 1 MAC 00230000
 ### T - Zielona antena MAC 00170312
+
+data zdarzenia | opis zdarzenia/zachowania 
+--- | --- 
+31-03-2017 | 9:10 restart 
 ### T - Antena WiFi MAC 001701ED
 ### P - Monitor 1 MAC 00220030
 
@@ -23,7 +27,9 @@ data zdarzenia | opis zdarzenia/zachowania
 
 ### P - Komputer 2 MAC 00220031
 ### K - Drzwi lazienki 2 MAC 00230002
-Czujnik zgłasza swoje położenie według interwału ustawionego w programie w module Spot - edycja
+data zdarzenia | opis zdarzenia/zachowania 
+--- | --- 
+31-03-2017 | 9:30 restart
 ### P - Czajnik 3 antena GSM MAC 00220034 
 
 data zdarzenia | opis zdarzenia/zachowania 
@@ -57,6 +63,6 @@ data zdarzenia | opis zdarzenia/zachowania
 ### K - Kompas samochodowy 3 MAC 00230003
 ### P - Gniazdko 7 WIFI MAC 00220038		
 ### P - Gniazdko 8 MAC 00220038
-### T- Czujnik temperatury 3 MAC 001705E2
-### T- Czujnik temperatury 4 MAC 001705DF
-### T- Czujnik temperatury 5 MAC 00170488
+### T - Czujnik temperatury 3 MAC 001705E2
+### T - Czujnik temperatury 4 MAC 001705DF
+### T - Czujnik temperatury 5 MAC 00170488
