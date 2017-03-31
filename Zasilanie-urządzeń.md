@@ -42,10 +42,9 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 ### T - Okno u E&R temp2 MAC 0017024C
 
-
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x alkaiczne Rocket LR03` | *09-02-2017* | **3V** | nadal | brak | 200 | pomiar dnia *03-03-2017*  **2,9V** *23-03-2017*  **2,8V**
+`baterie 2x alkaiczne Rocket LR03` | *09-02-2017* | **3V** | nadal | brak | 12 | pomiar dnia *03-03-2017*  **2,9V** *23-03-2017*  **2,8V**
 
 ### T - Sufit A4 MAC 00170485
 
@@ -95,14 +94,14 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 200 | brak
+`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | brak
 
 ### T- Czujnik temperatury 5 MAC 00170488
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x ` | *brak* | **brak** | brak | brak | 200 | brak
+`bateria 2x ` | *brak* | **brak** | brak | brak | 12 | brak
 
 ## Kompas
 
@@ -110,19 +109,19 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket R6` | *23-03-2017* | **3V** | nadal |1 | 200 | brak 
+`baterie 2x zwykłe Rocket R6` | *23-03-2017* | **3V** | nadal | 11 | 200 | brak 
 
 ### K - Drzwi lazienki MAC 00230002
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 1x pastylkowa chińska` | *02-03-2017* | **3V** | brak | brak | 200 | brak
+`baterie 1x pastylkowa chińska` | *02-03-2017* | **3V** | 31-03-2017 | **2,3V** | 200 | brak
 
 ### K - Kompas samochodowy 3 MAC 00230003
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | nadal | brak | 200 | brak
+`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | nadal | brak | 12 | brak
 
 ## Prąd
 
@@ -154,9 +153,9 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 ### P - Gniazdko 5 MAC 00220035
 
-Zasilanie | od dnia | napięcie I dnia | do dnia | napięcie ostatniego dnia | wersja oprogramowania | uwagi
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 1x akumulator  6800mAh` | *06-03-2017* | **3,7V** | *27-03-2017* | **1,6V** | 200 | brak
+`bateria 1x akumulator  6800mAh` | *06-03-2017* | **3,7V** | *27-03-2017* | **1,6V** | 11 | brak
 `bateria 1x akumulator  6800mAh` | *27-03-2017* | **3,7V** | nadal | brak | 11 | brak
 
 ### P - Drukarka 6 MAC 00220035
@@ -170,10 +169,10 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | nadal | brak | 200 | brak
+`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | nadal | ** | 200 | brak
 	
 ### P - Gniazdko 8 MAC 00220038
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x akumulator GP 800mAh  HR03` | *22-03-2017* | **2,5V** | nadal | brak | 200 | brak
+`bateria 2x akumulator GP 800mAh  HR03` | *22-03-2017* | **2,5V** | nadal | ** | 200 | brak
