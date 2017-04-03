@@ -115,7 +115,7 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 1x pastylkowa chińska` | *02-03-2017* | **3V** | 31-03-2017 | **2,3V** | 200 | brak
+`baterie 1x pastylkowa chińska` | *02-03-2017* | **3V** | 31-03-2017 | **2,3V** | 11 | brak
 
 ### K - Kompas samochodowy 3 MAC 00230003
 
