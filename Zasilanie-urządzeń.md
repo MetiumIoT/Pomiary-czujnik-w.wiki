@@ -66,7 +66,7 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket R6` | *21-02-2017* | **3V** | nadal | brak | 200 | *03-03-2017* **3V** *23-03-2017* **2,8V**
+`baterie 2x zwykłe Rocket R6` | *21-02-2017* | **3V** | nadal | brak | 11 | *03-03-2017* **3V** *23-03-2017* **2,8V**
 
 ### T - Czujnik temperatury MAC 001702B2
 
