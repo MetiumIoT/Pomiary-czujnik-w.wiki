@@ -20,4 +20,4 @@ Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC | Wiadom. odrz. | in
 
 Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. | uwagi 
 --- | --- | --- | --- | --- | --- | --- | --- | ---  
-04-04-2017 | 9:13 | 14 | 3s | 76 | 2,6 | 4% | 3s | * |
+04-04-2017 | 9:13 | 14 | 3s | 83 | 2,6 | 4% | 3s | pomiar jałowy: 10-14, pomiar podczas pracy: 20-27
