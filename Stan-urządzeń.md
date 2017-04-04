@@ -172,8 +172,9 @@ data zdarzenia | opis stanu
 
 ### T- Czujnik temperatury 4 MAC 001705DF
 
+
+### T- Czujnik temperatury 5 MAC 00170488
+
 data zdarzenia | opis stanu
 --- | --- 
 28-03-2017 | Uruchomienie
-
-### T- Czujnik temperatury 5 MAC 00170488
