@@ -94,14 +94,13 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | brak
+`bateria 2x ` | *brak* | **brak** | brak | brak | 12 | brak
 
 ### T- Czujnik temperatury 5 MAC 00170488
 
-
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x ` | *brak* | **brak** | brak | brak | 12 | brak
+`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | brak
 
 ## Kompas
 
