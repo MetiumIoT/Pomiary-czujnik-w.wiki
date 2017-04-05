@@ -35,4 +35,5 @@ Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | i
 Data | godzina | uwagi
 --- | --- | ---
 04-04-2017 | 10:50 | pomiar jałowy: 10-14, pomiar podczas pracy: 20-27
+05-04-2017 | 11:20 | czujnik rozłączył się z bazą, po ostatnim knock nie powrócił dopiero po restarcie zaczął zgłaszać dane w bazie
 
