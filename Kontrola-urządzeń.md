@@ -24,11 +24,12 @@ Data | godzina | uwagi
 04-04-2017 | 9:10 | Po resecie serwera zgłosił się po 10s 
 
 
-## T - Komputer 2 MAC 00220031
+## P - Komputer 2 MAC 00220031
 
-Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. | uwagi 
---- | --- | --- | --- | --- | --- | --- | --- | ---  
-04-04-2017 | 9:13 | 14 | 3s | 83 | 2,6 | 4% | 3s | pomiar jałowy: 10-14, pomiar podczas pracy: 20-27
+Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
+--- | --- | --- | --- | --- | --- | --- | ---  
+04-04-2017 | 9:13 | 14 | 3s | 81 | 2,6 | 4% | 3s 
+07-04-2017 | 9:19 | 15 | 3s | 92 | 2,6 | 1% | 3s
 
 ### Uwagi
 
@@ -36,4 +37,49 @@ Data | godzina | uwagi
 --- | --- | ---
 04-04-2017 | 10:50 | pomiar jałowy: 10-14, pomiar podczas pracy: 20-27
 05-04-2017 | 11:20 | czujnik rozłączył się z bazą, po ostatnim knock nie powrócił dopiero po restarcie zaczął zgłaszać dane w bazie
+07-04-2017 | 9:20 | pomiar jałowy : 54-56 pomiar podczas pracy 58 -59
 
+## T - E&Rtemp2 MAC 0017024C
+
+Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
+--- | --- | --- | --- | --- | --- | --- | ---   
+07-04-2017 | 10:17 | 15 | 3s | 80 | 2,6 | 14% | 3s 
+### Uwagi
+
+Data | godzina | uwagi
+--- | --- | ---
+
+## P - Drukarka 6 MAC 00220036
+
+Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
+--- | --- | --- | --- | --- | --- | --- | --- 
+07-04-2017 | 8:46 | 0 | 3s | 83 | 2,6 | 15% | 3s 
+
+### Uwagi
+
+Data | godzina | uwagi
+--- | --- | ---
+07-04-2017 | 9:24 | pomiar jałowy: 19 
+
+## P - Monitor 1 MAC 00220030
+
+Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
+--- | --- | --- | --- | --- | --- | --- | --- 
+07-04-2017 | 9:02 | 15 | 3s | 70 | 2,6 | 1% | 3s 
+
+### Uwagi
+
+Data | godzina | uwagi
+--- | --- | ---
+07-04-2017 | 9:22 | pomiar jałowy: 31 podczas pracy : 83 - 86
+
+## P - czujnik temp.5 MAC 00170488
+
+Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
+--- | --- | --- | --- | --- | --- | --- | --- 
+07-04-2017 | 10:13 | 15 | 3s | 70 | 3 | 1% | 5min 
+
+### Uwagi
+
+Data | godzina | uwagi
+--- | --- | ---
