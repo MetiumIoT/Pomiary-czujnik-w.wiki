@@ -135,7 +135,10 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket R6` | *01-03-2017* | **3V** | nadal | brak | 200 | brak
+`baterie 2x zwykłe Rocket R6` | *01-03-2017* | **3V** | *07-04-2017* | **2,3V** | 10 | brak
+`baterie 2x alkaiczne Powermaker R6` | *07-04-2017* | **2,6V** | nadal | brak | 200 | brak
+
+
 
 
 ### P - Czajnik 3 Antena GSM MAC 00220034
