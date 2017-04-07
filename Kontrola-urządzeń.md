@@ -37,7 +37,7 @@ Data | godzina | uwagi
 --- | --- | ---
 04-04-2017 | 10:50 | pomiar jałowy: 10-14, pomiar podczas pracy: 20-27
 05-04-2017 | 11:20 | czujnik rozłączył się z bazą, po ostatnim knock nie powrócił dopiero po restarcie zaczął zgłaszać dane w bazie
-07-04-2017 | 9:20 | pomiar jałowy : 54-56 pomiar podczas pracy 58 -59
+07-04-2017 | 9:20 | pomiar jałowy : 79-89 pomiar podczas pracy 910-1426
 
 ## T - E&Rtemp2 MAC 0017024C
 
@@ -72,12 +72,25 @@ Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | i
 Data | godzina | uwagi
 --- | --- | ---
 07-04-2017 | 9:22 | pomiar jałowy: 31 podczas pracy : 83 - 86
+07-04-2017 | 11:15 | pomiar jałowy 111 podczas pracy 1643 -210
 
-## P - czujnik temp.5 MAC 00170488
+## T - czujnik temp.5 MAC 00170488
 
 Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
 --- | --- | --- | --- | --- | --- | --- | --- 
 07-04-2017 | 10:13 | 15 | 3s | 70 | 3 | 1% | 5min 
+
+### Uwagi
+
+Data | godzina | uwagi
+--- | --- | ---
+07-04-2017 | 11:10 | częste występowanie knock w database w odstępach 10, 20 , 30 minutowych
+
+## T - temp A8 MAC 00170383
+
+Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
+--- | --- | --- | --- | --- | --- | --- | --- 
+07-04-2017 | 13:13 | 15 | 3s | 70 | 3 | 3% | 3s
 
 ### Uwagi
 
