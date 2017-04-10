@@ -128,8 +128,9 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket R6` | *27-02-2017* | **3V** | *20-03-2017* | **1,4V** | 200 | *15-03-2017*  **2,4V**   
-`baterie 2x zwykłe Rocket R6` | *20-03-2017* | **2,4V** | *20-03-2017* | **1,2V** | 200 | brak
+`baterie 2x zwykłe Rocket R6` | *27-02-2017* | **3V** | *20-03-2017* | **1,4V** | 10 | *15-03-2017*  **2,4V**   
+`baterie 2x zwykłe Rocket R6` | *20-03-2017* | **2,4V** | *20-03-2017* | **1,2V** | 10 | brak
+`baterie 2x zwykłe Diall R6` | *10-04-2017* | **3V** | nadal | ** | 15 | brak
  
 ### P - Komputer 2 MAC 00220031
 
