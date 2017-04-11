@@ -16,7 +16,8 @@
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3,1V** | nadal | brak | 10 | **
+`baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3,1V** | nadal | brak | 10 | brak
+`baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3V** | nadal | brak | 16 | brak
 
 ### T - WC A5 MAC 0017031F
 
@@ -31,7 +32,8 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x akumulatory Warta 1000mAh` | *29-12-2016* | **3V** | *27-03-2017* | **1,2V** | 11 | pomiar dnia *03-03-2017*  **2,5V** 
-`baterie 2x akumulatory Warta 1000mAh` | *27-03-2017* | **2,7V** | nadal | brak | 11 | **
+`baterie 2x akumulatory Warta 1000mAh` | *27-03-2017* | **2,7V** | nadal | brak | 11 | brak
+`baterie 2x akumulatory Warta 1000mAh` | *11-04-2017* | **2,7V** | nadal | brak | 15 | brak
 
 ### T - podłoga A9 MAC 001703CA
 
@@ -45,21 +47,22 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x alkaiczne Rocket LR03` | *09-02-2017* | **3V** | nadal | brak | 12 | pomiar dnia *03-03-2017*  **2,9V** *23-03-2017*  **2,8V**
+`baterie 2x alkaiczne Rocket LR03` | *11-04-2017* | **2,8V** | nadal | brak | 15 | brak
 
 ### T - Sufit A4 MAC 00170485
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket LR03` | *03-02-2017* | **3V** | *03-03-2017* | ** | 10 | brak 
-`baterie 2x akumulatory 1000mAh Warta HR03`| *03-02-2017* | **2,6V**| nadal | ** | 10 | brak
+`baterie 2x zwykłe Rocket LR03` | *03-02-2017* | **3V** | *03-03-2017* | brak | 10 | brak 
+`baterie 2x akumulatory 1000mAh Warta HR03`| *03-02-2017* | **2,6V**| nadal | brak | 10 | brak
 
 ### T - Zielona antena MAC 00170312
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 1x pastylkowa chińska` | *21-02-2017* | **3V** | nadal | ** | 11 | *03-03-2017* **2,8V** *23-03-2017* **2,8V**
+`baterie 1x pastylkowa chińska` | *21-02-2017* | **3V** | nadal | brak | 11 | *03-03-2017* **2,8V** *23-03-2017* **2,8V**
 
 ### T - Antena WiFi MAC 001701ED
 
@@ -80,15 +83,15 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 1x pastylkowa chińska` | *07-03-2017* | **3V** | *11-03-2017* | **2,3V** | 200 | **
-`baterie 1x pastylkowa chińska` | *13-03-2017* | **3,3V** | nadal | brak | 200 | **
+`baterie 1x pastylkowa chińska` | *07-03-2017* | **3V** | *11-03-2017* | **2,3V** | 200 | brak
+`baterie 1x pastylkowa chińska` | *13-03-2017* | **3,3V** | nadal | brak | 200 | brak
 	
 ### T- Czujnik temperatury 3 MAC 001705E2
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | **
+`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | brak
 
 ### T- Czujnik temperatury 4 MAC 001705DF
 
@@ -101,6 +104,8 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | brak
+`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 16 | brak
+
 
 ## Kompas
 
@@ -130,14 +135,14 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x zwykłe Rocket R6` | *27-02-2017* | **3V** | *20-03-2017* | **1,4V** | 10 | *15-03-2017*  **2,4V**   
 `baterie 2x zwykłe Rocket R6` | *20-03-2017* | **2,4V** | *20-03-2017* | **1,2V** | 10 | brak
-`baterie 2x zwykłe Diall R6` | *10-04-2017* | **3V** | nadal | ** | 15 | brak
+`baterie 2x zwykłe Diall R6` | *10-04-2017* | **3V** | nadal | brak | 15 | brak
  
 ### P - Komputer 2 MAC 00220031
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x zwykłe Rocket R6` | *01-03-2017* | **3V** | *07-04-2017* | **2,3V** | 10 | brak
-`baterie 2x alkaiczne Powermaker R6` | *07-04-2017* | **2,6V** | nadal | brak | 200 | brak
+`baterie 2x alkaiczne Powermaker R6` | *07-04-2017* | **2,6V** | nadal | brak | 15 | brak
 
 
 
@@ -172,10 +177,10 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | nadal | ** | 200 | brak
+`bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | nadal | brak | 200 | brak
 	
 ### P - Gniazdko 8 MAC 00220038
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x akumulator GP 800mAh  HR03` | *22-03-2017* | **2,5V** | nadal | ** | 200 | brak
+`bateria 2x akumulator GP 800mAh  HR03` | *22-03-2017* | **2,5V** | nadal | brak | 200 | brak
