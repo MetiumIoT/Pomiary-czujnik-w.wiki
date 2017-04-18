@@ -7,7 +7,7 @@
 * [Rodzaje i zasięg anten](https://github.com/MetiumIoT/Pomiary-czujnik-w/wiki/Zasi%C4%99g-anten)
 * [Anteny urządzeń](https://github.com/MetiumIoT/Pomiary-czujnik-w/wiki/Anteny-urz%C4%85dze%C5%84)
 
-## Działanie i zachowania urządzeń
+## Działanie i zachowania urządzeń pomiarowych
 
 ### Komunikaty
 
