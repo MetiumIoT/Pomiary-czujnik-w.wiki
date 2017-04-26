@@ -152,29 +152,41 @@ data zdarzenia | opis stanu
 --- | --- 
 21-03-2017 | Uruchomienie
 
-### P - Gniazdko 7 WIFI MAC 00220038
+### P - Gniazdko 7 WIFI MAC 00220038 typ: ASC 712
 
 data zdarzenia | opis stanu
 --- | --- 
 22-03-2017 | Uruchomienie
 
-### P - Gniazdko 8 MAC 00220038
+### P - Gniazdko 8 MAC 00220038 typ: ASC 712
 
 data zdarzenia | opis stanu
 --- | --- 
 22-03-2017 | Uruchomienie
 
-### T- Czujnik temperatury 3 MAC 001705E2
+### T- Czujnik temperatury 3 MAC 001705E2 typ: DS18B20
 
 data zdarzenia | opis stanu
 --- | --- 
 28-03-2017 | Uruchomienie
 
-### T- Czujnik temperatury 4 MAC 001705DF
+### T- Czujnik temperatury 4 MAC 001705DF typ: DS18B20
 
 
-### T- Czujnik temperatury 5 MAC 00170488
+### T- Czujnik temperatury 5 MAC 00170488 typ: DS18B20
 
 data zdarzenia | opis stanu
 --- | --- 
 28-03-2017 | Uruchomienie
+
+### M- Termopar.1  MAC 0017002F typ: max6675
+
+data zdarzenia | opis stanu
+--- | --- 
+25-04-2017 | Uruchomienie
+
+### T- Supertronic MAC 001700D8 typ: DS18B20
+
+data zdarzenia | opis stanu
+--- | --- 
+26-04-2017 | Uruchomienie
