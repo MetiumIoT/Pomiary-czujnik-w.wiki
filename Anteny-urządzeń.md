@@ -1,8 +1,9 @@
 urządzenie | rodzaj anteny
 --- | --- 
 W - hx 711 MAC 00190000 
-TP - mmax MAC 00210002 | antena drut
-TP - mmax2 MAC 00210001 | antena drut
+M - mmax MAC 00210002 | antena drut
+M - mmax2 MAC 00210001 | antena drut
+M - Termop.1 MAC 0017002F | antena drut
 T - Biurko A1 MAC 00170302 | Antena czipowa
 T - WC A5 MAC 0017031F | Antena drut
 T - temp A8 MAC 00170383 | Antena drut
