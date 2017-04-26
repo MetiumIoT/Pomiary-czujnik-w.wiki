@@ -17,6 +17,7 @@ T - Czujnik temperatury | Antena drut
 T- Czujnik temperatury 3 MAC 001705E2 | brak anteny
 T- Czujnik temperatury 4 MAC 001705DF | brak anteny
 T- Czujnik temperatury 5 MAC 00170488 | brak anteny
+T - Supertronic MAC 001700D8 | antena drut
 P - Monitor 1 MAC 00220030 | Antena czipowa
 P - Komputer 2 MAC 00220031 | brak anteny
 P -Czajnik 3 Antena GSM MAC 00220034 | Antena GSM
