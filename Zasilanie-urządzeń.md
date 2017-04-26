@@ -7,8 +7,13 @@
 ### X - test MAC 00130020
 
 ## Temperatura termopar
-### TP - mmax MAC 00210002
-### TP - mmax2 MAC 00210001
+### M - mmax MAC 00210002
+### M - mmax2 MAC 00210001
+### M - Termop.1 MAC 0017002F
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`baterie 2x alkaiczne VARTA R6`| *25-04-2017* | **3V** | nadal | brak | 17 | brak
 
 ## Temperatura
 
