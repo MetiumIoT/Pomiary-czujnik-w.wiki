@@ -40,6 +40,7 @@ data zdarzenia | opis stanu
 data zdarzenia | opis stanu
 --- | --- 
 09-02-2017 | Uruchomienie
+27-04-2017 | wymiana baterii
 
 ### T - Okno u E&R temp2 MAC 0017024C typ: DS18B20
 
