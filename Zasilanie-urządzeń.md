@@ -112,6 +112,37 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 `bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | brak
 `bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 16 | brak
 
+### T- Czujnik temp.6 MAC 00170390
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Varta LR03` | *27-04-2017* | **3V** | nadal | brak | 18 | brak
+
+### T- Czujnik temp.7 MAC 0017038C
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Varta LR03` | *27-04-2017* | **3V** | nadal | brak | 18 | brak
+
+### M- MAX3 MAC 00210003
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Varta R6` | *27-04-2017* | **3V** | nadal | brak | 18 | brak
+
+### T- Supertronic MAC 001700D8
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Varta R6` | *27-04-2017* | **3V** | nadal | brak | 18 | brak
+
+### T- Supertronic2 MAC 00170014
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Varta R6` | *27-04-2017* | **3V** | nadal | brak | 18 | brak
+
+
 
 ## Kompas
 
