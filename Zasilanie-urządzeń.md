@@ -45,7 +45,8 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x alkaiczne Powermaker R6` | *09-02-2017* | **3V** | nadal | brak | 10 | pomiar dnia *03-03-2017* **2,7V**
+`baterie 2x zywkłe Rocket R6` | *09-02-2017* | **3V** | 27-04-2017 | 1,8V | 10 | pomiar dnia *03-03-2017* **2,7V**
+`baterie 2x alkaiczne Varta R6` | *27-04-2017* | **3V** | nadal | brak | 17 | brak
 
 ### T - Okno u E&R temp2 MAC 0017024C
 
