@@ -179,14 +179,33 @@ data zdarzenia | opis stanu
 --- | --- 
 28-03-2017 | Uruchomienie
 
-### M- Termopar.1  MAC 0017002F typ: max6675
-
-data zdarzenia | opis stanu
---- | --- 
-25-04-2017 | Uruchomienie
 
 ### T- Supertronic MAC 001700D8 typ: DS18B20
 
 data zdarzenia | opis stanu
 --- | --- 
 26-04-2017 | Uruchomienie
+
+### T- Supertronic2 MAC 00170014 typ: DS18B20
+
+data zdarzenia | opis stanu
+--- | --- 
+27-04-2017 | Uruchomienie
+
+### T- Czujnik temp.6 MAC 00170390 typ: DS18B20
+
+data zdarzenia | opis stanu
+--- | --- 
+27-04-2017 | Uruchomienie
+
+### T- Czujnik temp.7 MAC 0017038C typ: DS18B20
+
+data zdarzenia | opis stanu
+--- | --- 
+27-04-2017 | Uruchomienie
+
+### M - max3 MAC 0017002F typ: max6675
+
+data zdarzenia | opis stanu
+--- | --- 
+25-04-2017 | Uruchomienie
