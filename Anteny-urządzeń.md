@@ -3,6 +3,7 @@ urządzenie | rodzaj anteny
 W - hx 711 MAC 00190000 
 M - mmax MAC 00210002 | antena drut
 M - mmax2 MAC 00210001 | antena drut
+M - mmax3 MAC 00210003 | antena drut
 M - Termop.1 MAC 0017002F | antena drut
 T - Biurko A1 MAC 00170302 | Antena czipowa
 T - WC A5 MAC 0017031F | Antena drut
@@ -17,7 +18,10 @@ T - Czujnik temperatury | Antena drut
 T- Czujnik temperatury 3 MAC 001705E2 | brak anteny
 T- Czujnik temperatury 4 MAC 001705DF | brak anteny
 T- Czujnik temperatury 5 MAC 00170488 | brak anteny
+T- Czujnik temp.6 MAC 0017038C | brak anteny
+T- Czujnik temp.7 MAC 00170390 | brak anteny
 T - Supertronic MAC 001700D8 | antena drut
+T - Supertronic2 MAC 00170014 | antena drut
 P - Monitor 1 MAC 00220030 | Antena czipowa
 P - Komputer 2 MAC 00220031 | brak anteny
 P -Czajnik 3 Antena GSM MAC 00220034 | Antena GSM
