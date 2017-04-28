@@ -116,13 +116,13 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`akumulator 2x 850mha LR03` | *27-04-2017* | **2,8V** | nadal | brak | 18 | brak
+`akumulator 2x 850mAh LR03` | *27-04-2017* | **2,7V** | nadal | brak | 18 | brak
 
 ### T- Czujnik temp.7 MAC 0017038C
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`akumulator 2x 850mha LR03` | *27-04-2017* | **2,8V** | nadal | brak | 18 | brak
+`akumulator 2x 850mAh LR03` | *27-04-2017* | **2,7V** | nadal | brak | 18 | brak
 
 ### M- MAX3 MAC 00210003
 
