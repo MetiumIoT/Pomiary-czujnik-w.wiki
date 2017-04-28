@@ -98,12 +98,6 @@ Data | godzina | uwagi
 --- | --- | ---
 
 
-## M - Termopar.1 MAC 0017002F
-
-Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
---- | --- | --- | --- | --- | --- | --- | --- 
-25-04-2017 | 13:13 | 17 | 3s | 75 | 3 | 2% | 9s
-
 ## T - Supertronic MAC 001700D8
 
 Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz. | inter. 
