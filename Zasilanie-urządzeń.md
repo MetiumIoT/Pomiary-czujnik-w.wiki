@@ -53,7 +53,7 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x alkaiczne Rocket LR03` | *09-02-2017* | **3V** | nadal | brak | 12 | pomiar dnia *03-03-2017*  **2,9V** *23-03-2017*  **2,8V**
-`baterie 2x alkaiczne Rocket LR03` | *11-04-2017* | **2,8V** | 23-05-2017 | brak | 15 | brak
+`baterie 2x alkaiczne Rocket LR03` | *11-04-2017* | **2,8V** | 23-05-2017 | brak | 15 | interwał: 3sek.
 `baterie 2x akumulatory no-name` | *23-05-2017* | **2,4V** | nadal | brak | 17 | brak
 
 ### T - Sufit A4 MAC 00170485
