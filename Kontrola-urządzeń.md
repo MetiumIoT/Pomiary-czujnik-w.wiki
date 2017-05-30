@@ -9,7 +9,7 @@ Data uruch.| Godzina | wersja opr. | czas rej. | RSSI | VCC |  Wiadom. odrz.| in
 Data | godzina | uwagi
 --- | --- | ---
 03-04-2017 | 11:50 | po uruchomieniu wskazanie wartości 85 a potem -62, potem prawidłowa wartość pomiarowa.
-04-04-2017 | 9:00 | Po resecie serwera zgłosił się po 10s 
+04-04-2017 | 9:00 | Po resecie serwera zgłosił się po upływie 10s 
 
 ## T - Biurko A1 Mac 00170302
 
