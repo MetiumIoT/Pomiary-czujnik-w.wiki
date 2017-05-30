@@ -2,7 +2,7 @@
 
 ### W - hx 711 MAC 00190000
 
-## Testowy
+## Testowy czujnik
 
 ### X - test MAC 00130020
 
