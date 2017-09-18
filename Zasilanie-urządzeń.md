@@ -61,8 +61,8 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`baterie 2x zwykłe Rocket LR03` | *03-02-2017* | **3V** | *03-03-2017* | brak | 10 | brak 
-`baterie 2x akumulatory 1000mAh Warta HR03`| *03-02-2017* | **2,6V**| nadal | brak | 10 | brak
+`baterie 2x zwykłe Rocket LR03` | *03-02-2017* | **3V** | *03-06-2017* | brak | 10 | brak 
+`baterie 2x akumulatory 1000mAh Warta HR03`| *03-06-2017* | **2,6V**| nadal | brak | 10 | brak
 
 ### T - Zielona antena MAC 00170312
 
