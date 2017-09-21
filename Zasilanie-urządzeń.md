@@ -147,6 +147,13 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `bateria 2x alkaiczne Varta R6` | *27-04-2017* | **3V** | nadal | brak | 18 | brak
 
+### T- TMA LODÓWKA MAC: 00210006
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x alkaiczne Energizer R6` | *21-09-2017* | **3,2V** | nadal | brak | 26 | interwał 3s
+
+
 
 
 ## Kompas
