@@ -22,7 +22,10 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3,1V** | nadal | brak | 10 | brak
-`baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3V** | nadal | brak | 16 | brak
+`baterie 2x alkaiczne Rocket LR03`| *09-02-2017* | **3V** | 10-04-2017 | brak | 16 | brak
+`baterie 2x powermaker LR03`| *10-04-2017* | **3V** | 22-06-2017 | brak | 20 | brak
+`baterie 2x powermaker LR03`| *22-06-2017* | **3V** | 19-09-2017 | brak | 20 | brak
+`baterie 2x powermaker LR03`| *21-09-2017* | **3,2V** | nadal | brak | 20 | brak
 
 ### T - WC A5 MAC 0017031F
 
