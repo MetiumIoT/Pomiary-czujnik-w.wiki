@@ -56,13 +56,14 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 `baterie 2x alkaiczne Rocket LR03` | *11-04-2017* | **2,8V** | 23-05-2017 | brak | 15 | interwał: 3sek.
 `baterie 2x akumulatory no-name` | *23-05-2017* | **2,4V** | nadal | brak | 17 | brak
 
-### T - Sufit A4 MAC 00170485
+### T - piwnica/podłoga MAC 00170485
 
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `baterie 2x zwykłe Rocket LR03` | *03-02-2017* | **3V** | *03-06-2017* | brak | 10 | brak 
-`baterie 2x akumulatory 1000mAh Warta HR03`| *03-06-2017* | **2,6V**| nadal | brak | 10 | brak
+`baterie 2x akumulatory 1000mAh Warta HR03`| *03-06-2017* | **2,6V**| *20-09-2017* | brak | 25 | brak
+`baterie 2x akumulatory 1000mAh Warta HR03`| *21-09-2017* | **2,6V**|nadal | brak | 25 | brak
 
 ### T - Zielona antena MAC 00170312
 
