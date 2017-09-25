@@ -108,7 +108,9 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x ` | *07-09-2017* | **2,4V** | nadal | brak | 25 | brak
+`bateria 2x ` | *07-09-2017* | **2,4V** | 25-09-2016 | **2,1V** | 25 | interwał 15 min
+`bateria 2x akumulator` | *25-09-2017* | **2,9V** | nadal | brak | 25 | interwał 3s
+
 
 ### T- Czujnik temperatury 5 MAC 00170488
 
