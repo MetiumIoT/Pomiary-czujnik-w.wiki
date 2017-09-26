@@ -2,9 +2,6 @@
 
 ### W - hx 711 MAC 00190000
 
-## Testowy czujnik
-
-### X - test MAC 00130020
 
 ## Temperatura termopar
 ### M - mmax MAC 00210002
@@ -42,6 +39,13 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 `baterie 2x akumulatory Warta 1000mAh` | *29-12-2016* | **3V** | *27-03-2017* | **1,2V** | 11 | pomiar dnia *03-03-2017*  **2,5V** 
 `baterie 2x akumulatory Warta 1000mAh` | *27-03-2017* | **2,7V** | nadal | brak | 11 | brak
 `baterie 2x akumulatory Warta 1000mAh` | *11-04-2017* | **2,7V** | nadal | brak | 15 | brak
+
+### T- Na zewnątrz MAC:001703EB
+
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`baterie 2x akumulatory` | *26-09-2017* | **2.9V** | nadal | brak | 0 | interwał 3s
 
 ### T - podłoga A9 MAC 001703CA
 
