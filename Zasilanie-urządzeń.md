@@ -184,6 +184,13 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
 `bateria 2x akumulator GP 800mAh HR03` | *22-03-2017* | **2,5V** | nadal | brak | 12 | brak
 
+### K - Chodnik MAC 00230006
+
+Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
+--- | --- | --- | --- | --- | --- | ---
+`bateria 2x Varta LR03` | *27-09-2017* | **3V** | nadal | brak | 24 | brak
+
+
 ## Prąd
 
 ### P - Monitor 1 MAC 00220030
