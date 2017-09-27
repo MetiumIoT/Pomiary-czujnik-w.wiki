@@ -120,8 +120,10 @@ Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 
 Zasilanie | od dnia | VCC1 | do dnia | VCC2 | wer. | uwagi
 --- | --- | --- | --- | --- | --- | ---
-`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 12 | brak
-`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | nadal | brak | 16 | brak
+`bateria 2x alkaiczne Powermaker LR03` | *28-03-2017* | **3V** | 20-06-2017 | **2,2V** | 16 | poprzednia wers. 12
+`bateria 2x alkaiczne Varta LR03` | *20-06-2017* | **3V** | 27-09-2017 | **2,5V** | 16 | brak
+`bateria 2x akumulator LR03` | *27-09-2017* | **2,8V** | nadal | brak | 16 | brak
+
 
 ### T- Czujnik temp.6 MAC 00170390
 
